@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - موقع الأعلام</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>تسجيل الدخول</h1>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">اسم المستخدم</label>
+                    <input type="text" id="username" placeholder="أدخل اسم المستخدم" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" placeholder="أدخل كلمة المرور" required>
+                </div>
+                <div class="input-group">
+                    <label for="country">اختر الدولة</label>
+                    <select id="country">
+                        <option value="">اختر الدولة</option>
+                        <option value="eg">🇪🇬 مصر</option>
+                        <option value="dz">🇩🇿 الجزائر</option>
+                        <option value="sa">🇸🇦 السعودية</option>
+                        <option value="fr">🇫🇷 فرنسا</option>
+                        <option value="us">🇺🇸 الولايات المتحدة</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">تسجيل الدخول</button>
+            </form>
+            <p class="message" id="message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
